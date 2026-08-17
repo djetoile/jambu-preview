@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper.46KR-Hf1.js";var t=async()=>{let{iniciarMovimento:t}=await e(async()=>{let{iniciarMovimento:e}=await import(`./motion.e6GDjOsa.js`);return{iniciarMovimento:e}},[]);t()};document.readyState===`complete`?t():window.addEventListener(`load`,()=>void t(),{once:!0});

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Botão floral do jambu: miolo dourado alongado sobre fundo de mata. -->
+  <rect width="64" height="64" rx="14" fill="#050D08"/>
+  <ellipse cx="32" cy="30" rx="13" ry="17" fill="#E8B84B"/>
+  <ellipse cx="32" cy="26" rx="7" ry="9" fill="#8C2F1E" opacity="0.75"/>
+  <path d="M32 47v9" stroke="#2F6B3C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 52c-6 0-9-3-10-6 5-1 9 1 10 6Z" fill="#2F6B3C"/>
+</svg>

@@ -1,0 +1,17 @@
+# Cloudflare Pages lê este arquivo. Os assets em /_astro/ têm hash no nome,
+# então podem ser cacheados para sempre; o HTML nunca, senão uma atualização
+# de cardápio levaria dias para aparecer.
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN

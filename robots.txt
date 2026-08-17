@@ -1,0 +1,17 @@
+# PRÉVIA — não indexar.
+#
+# O site está no ar para aprovação do cliente, com textos de cardápio ainda
+# não validados e fotos pendentes. Deixar o Google indexar agora criaria uma
+# página concorrendo com o negócio real do Jambu, fora do controle dele.
+#
+# NA HORA DE LANÇAR, trocar todo este arquivo por:
+#
+#   User-agent: *
+#   Allow: /
+#
+#   Sitemap: https://jambu.pages.dev/sitemap-index.xml
+#
+# e conferir que a meta robots em Base.astro também saiu.
+
+User-agent: *
+Disallow: /
